@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness index page</title>
+    <link rel="stylesheet" href="CSS/fitness.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+  <header>
+        <div class="header">
+            
+            <div class="headlogo">
+                <img src="image/logo.png" alt="image">
+            </div>
+
+
+            <div class="headout">
+            <div class="headnav">
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="subscrip.html">Subscriptions</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </div>
+            <div class="headsea">
+                <input type="text" placeholder="Search  Programs">
+                <i class="bi bi-search" style="font-size: 24px;"></i>
+
+            </div>
+            </div>
+
+          
+
+                <a href="#register">
+          <div class="reg">
+            Register
+          </div>
+            </a>
+        </div>
+
+
+
+
+
+
+    </header>
+    
+
+
+
+    <!--Login -->
+<div class="login" id="register">
+
+   <div class="log">
+    
+    <div class="loglt" id="lolt">
+        <h2>Register Free!</h2>
+        <input type="text" placeholder="Enter your email">
+        <input type="password" placeholder="Password">
+        <div class="logltin">
+            <button id="btnn">Login</button>
+            <p>Forget Yout Password?</p>
+        </div>
+        <h3>Sign Up Using</h3>
+        <div class="bor">
+            <i class="fa-brands fa-google"style="color: red;font-size: 30px;"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <i class="fab fa-facebook-f"style="color: blue;font-size: 30px;"></i>&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+                <i class="bi bi-twitter text-info fs-3"style="color: blue;font-size: 30px;"></i>&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+               <i class="fab fa-instagram"style="color: purple;font-size: 30px;"></i>
+          
+        </div>
+        <div class="loglast">
+           <p>Don't have an account?</p> 
+           <a href="#signup">Create New Account</a>
+        </div>
+
+    </div>
+
+<div class="logrt">
+    <img src="image/log.png" alt="image">
+</div>
+
+
+
+   </div>
+   </div>
+
+
+
+   <div class="signup" id="signup">
+    <div class="sign">
+        
+        <div class="signlt">
+            <img src="image/home3.png" alt="image">
+        </div>
+        
+        <div class="signrt" id="sigrt" >
+                    <div class="cr" style="font-size: 40px;"><a href="index.html">&times;</a></div>
+            <h3>Sign Up</h3>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password"> <br>
+        <button id="bttn">Sign Up</button>
+        <p>Already Have an account? <a href="#register">Login</a></p>
+       
+        </div>
+    
+    </div>
+
+
+</div>
+
+
+
+
+<script>
+ document.getElementById("btnn").addEventListener("click", function(){
+     const mess = document.getElementById("lolt");
+         mess.textContent = "Login Successfully";
+
+     mess.style.display = "flex";           
+     mess.style.justifyContent = "center"; 
+     mess.style.alignItems = "center"; 
+     mess.style.backgroundColor = "red";
+     mess.style.fontSize = "50px";
+     mess.style.color = "white";
+
+     setTimeout(() => {
+        window.location.href = "home.html";
+    }, 1000);  
+ });
+
+</script>
+
+<!--Hidden signup-->
+
+
+
+
+
+<script>
+ document.getElementById("bttn").addEventListener("click", function() {
+     const messg = document.getElementById("sigrt");
+      messg.textContent = "SignUp Successfully";
+     messg.style.display = "flex";           
+     messg.style.justifyContent = "center"; 
+     messg.style.alignItems = "center"; 
+     messg.style.backgroundColor = "red";
+     messg.style.fontSize = "50px";
+     messg.style.color = "white";
+
+     setTimeout(() => {
+        window.location.href = "home.html"
+    }, 1000);  
+ });
+
+ 
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Home section-->
+
+<section>
+<div class="home1">
+    <div class="home1in">
+  <h1>Transform Your Body</h1>  
+  <h3>Lead Your Life</h3>
+  <div class="hom">
+  <button class="bttn">Start Journey</button> <button> Enquiry →</button>
+       <div class="homeltin">
+        <img src="image/home1.png" alt="image">
+        <div class="cir">+</div>
+       </div>
+       <p><b>4.9K Rating+</b> <br> Trusted by 50K Customers</p>
+       </div>
+       <p>A personalized fitness journey designed to help you build strength burn fat and boost confidence  <br>
+        with expert trainers proven programs and real results.</p>
+</div></div>
+
+
+
+<div class="home2out">
+    <h2>Why Choose Us</h2>
+    <div class="home2">
+       <div class="home2in">
+        <img src="image/ho21.png" alt="image">
+        <p>Expert Trainers</p>
+       </div> 
+       <div class="home2in">
+        <img src="image/ho22.png" alt="image">
+        <p>Flexible Options</p>
+       </div> 
+       <div class="home2in">
+        <img src="image/h023.png" alt="image">
+        <p>Cutting-EdgeTracking</p>
+       </div> 
+       <div class="home2in">
+        <img src="image/ho24.png" alt="image">
+        <p>Community Support</p>
+       </div> 
+    </div>
+</div>
+
+
+
+
+<div class="home3">
+    <div class="home3lt">
+        <img src="image/home3.png" alt="image">
+    </div>
+    <div class="home3rt">
+        <h3>About Us</h3>
+        <p>we're passionate about helping you become the strongest version of yourself with certified trainers science-based program and a community that motivates you every step of the way we make fitness simple accessible and effective -- for everyone.</p>
+    </div>
+</div>
+
+
+<div class="home4out">
+    <h3>Popular Programs</h3>
+
+    <div class="home4">
+       
+        <div class="home4in">
+            <div class="hea">
+             <span class="like-btn" id="likeBtn">🤍</span>
+            </div> 
+            <h4>Yoga for Beginners</h4>
+            <p>6 weeks</p>
+            <img src="image/ho41.png" alt="image">
+            <h4>Improve Flexibility</h4>
+            <p class="re">Trainer : Thompson</p>
+            <p class="re">Rupees : 2500/Month</p>
+            <button>Start Now</button>
+        </div>
+        
+        <div class="home4in">
+            <div class="hea">
+             <span class="like-btn" id="likeBtn">🤍</span>
+            </div>           
+             <h4>HIIT & Cross fit</h4>
+            <p>6 weeks</p>
+            <img src="image/ho42.png" alt="image">
+            <h4>Improve Flexibility</h4>
+            <p class="re">Trainer : Thompson</p>
+            <p class="re">Rupees : 2500/Month</p>
+            <button>Start Now</button>
+        </div>
+        
+        <div class="home4in">
+            <div class="hea">
+             <span class="like-btn" id="likeBtn">🤍</span>
+            </div> 
+            <h4>Nutrition for beginers</h4>
+            <p>6 weeks</p>
+            <img src="image/ho43.png" alt="image">
+            <h4>Improve Flexibility</h4>
+            <p class="re">Trainer : Thompson</p>
+            <p class="re">Rupees : 2500/Month</p>
+            <button>Start Now</button>
+        </div>
+       
+        <div class="home4in">
+            <div class="hea">
+             <span class="like-btn" id="likeBtn">🤍</span>
+            </div> 
+            <h4>Cardio</h4>
+            <p>6 weeks</p>
+            <img src="image/ho21.png" alt="image">
+            <h4>Improve Flexibility</h4>
+            <p class="re">Trainer : Thompson</p>
+            <p class="re">Rupees : 2500/Month</p>
+            <button>Start Now</button>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+
+<div class="subout">
+    <h2>Subscription</h2>
+ <div class="subscrip">
+    
+    <div class="subscrip1">
+        <h3>Basic Plan</h3>
+        <span class="gre">$ 7/Mon</span>
+        <p class="wid bac">No Frees Trail</p>
+        <p>&#9989;Limited Access only</p>
+        <p>&#10060;Group Challenges</p>
+        <p>&#10060;All Resources</p>
+        <p>&#10060;Nutrition tracking</p>
+        <p>&#10060;Trainer support</p>
+        <button class="btn">Subscribe Now</button>
+        <button class="bttn"> View detail</button>
+    </div>
+    
+    <div class="subscrip1">
+        <h3>Premium Plan</h3>
+        <span class="blu">$ 39/Mon</span>
+        <p class="wid blue">14 Days Free Trail</p>
+        <p>&#9989;Access to advanced workouts</p>
+        <p>&#9989;Group Challenges</p>
+        <p>&#9989;All Resources</p>
+        <p>&#9989;Nutrition tracking</p>
+        <p>&#9989;Trainer support</p>
+        <button class="btn">Subscribe Now</button>
+        <button class="bttn"> View detail</button>
+    </div>
+    
+    <div class="subscrip1">
+        <h3>Standard Plan</h3>
+        <span class="red">$ 19/Mon</span>
+        <p class="wid redd">7 Days Free Trail</p>
+        <p>&#9989;Access to advanced workouts</p>
+        <p>&#9989;Group Challenges</p>
+        <p>&#10060;All Resources</p>
+        <p>&#10060;Nutrition tracking</p>
+        <p>&#10060;Trainer support</p>
+        <button class="btn">Subscribe Now</button>
+        <button class="bttn"> View detail</button>
+    </div>
+ </div>
+
+</div>
+
+
+
+
+
+
+
+<div class="home5out">
+    <h2>Out Trainers</h2>
+    <div class="home5">
+        <div class="home5in">
+            <img src="image/ho51.png" alt="image">
+            <h4>Emma Thompson</h4>
+            <p>Specialty: Nutrition & Weight Loss</p>
+            <p>Certifications: ACE Certified Specialist </p>
+            <p>Experience: 7 years in nutrition + training</p>
+        </div>
+        <div class="home5in">
+            <img src="image/ho52.png" alt="image">
+            <h4>John Carter</h4>
+            <p>Specialty: Yoga & Mindfulness</p>
+            <p>Certifications: yoga Alliance RYT-100 </p>
+            <p>Experience: 6 Years in hollistic wellness</p>
+        </div>
+        <div class="home5in">
+            <img src="image/ho53.png" alt="image">
+            <h4>Sophiya Mart</h4>
+            <p>Specialty: Nutrition & Weight Loss</p>
+            <p>Certifications: ACE Certified Specialist </p>
+            <p>Experience: 7 years in nutrition + training</p>
+        </div>
+        <div class="home5in">
+            <img src="image/ho54.png" alt="image">
+            <h4>David Thompson</h4>
+            <p>Specialty: HIIT & Cross fit</p>
+            <p>Certifications: Cross fit level 2 coach.</p>
+            <p> Experience: 10 years in functional fitness</p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<div class="faqout">
+    <h2>Frequently Asked Questions (FAQ)</h2>
+
+    <div class="faq">
+        <div class="faqin">
+          <h3>1. Do I need to be fit before joining?</h3>
+          <p>Not at all! Our programs are designed for all levels - from beginners to advanced athletes. Trainers adjust workouts based on your ability.</p>  
+        </div>
+        <div class="faqin">
+            <h3>2. What types of classes do you offer?</h3>
+            <p>We offer a wide range: HIIT, Strength Training, Yoga, Pilates, CrossFit, Spin, Zumba, Boxing, and more.</p>
+        </div>
+        <div class="faqin">
+            <h3>3. Can I try a class before committing?</h3>
+            <p>Yes! We offer a free trial class so you can experience our workouts before signing up.</p>
+        </div>
+        <div class="faqin">
+            <h3>4. What equipment do I need for online classes?</h3>
+            <p>Most classes require just a mat and comfortable workout gear. Some strength classes may recommend dumbbells or resistance bands.</p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  const likeButtons = document.querySelectorAll('.like-btn');
+
+  likeButtons.forEach(btn => {
+    let liked = false;
+
+    btn.addEventListener('click', () => {
+      liked = !liked;
+      btn.textContent = liked ? '❤️' : '🤍';
+      btn.classList.toggle('liked', liked);
+    });
+  });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--footer section-->
+ <footer>
+    <hr class="gre">
+  <div class="footer">
+                <div class="foot1">
+                    <img src="image/logo.png" alt="image">
+            
+                </div>
+                <div class="foot2">
+                    <h3>About Us</h3>
+                    <li>WHO WE ARE</li>
+                    <li>OUR MISSION</li>
+                    <li>HOW IT WORKS</li>
+                    <li>SUCCESS</li>
+                    <li>COURSES</li>
+                </div>
+                <div class="foot3">
+                    <h3>QUICK LINKS</h3>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Blog</li>
+                </div>
+                <div class="foot3">
+                    <h3>Feature</h3>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </div>
+                <div class="foot4">
+                   <h3>Contact & Social</h3>
+                    <p>123 saik Street, Chennai, TN</p> 
+                    <p>+91 - 7867980-688</p>
+                <p>Fitness@fitnesscenter.com</p>
+                </div>
+                <div class="foot5">
+                    <img src="image/foot.png" alt="image">
+                </div>
+            </div>
+
+            <div class="foot">
+                <div> <p>&copy; 2025 Fitness Center. All rights reserved.</p>
+                <p>Terms & Conditions | Privacy Policy</p></div>
+            <div class="footlast">
+              <h4>Follow Us:</h4>
+              <div class="footlastin">
+              <p><i class="fab fa-youtube"style="font-size: 30px;"></i>&nbsp;&nbsp; 
+                <i class="fab fa-facebook-f"style="font-size: 30px;"></i>&nbsp;
+                <i class="bi bi-twitter text-info fs-3"style="font-size: 30px;"></i>
+               <i class="fab fa-instagram"style="font-size: 30px;"></i></p></div>
+            </div></div>
+        
+
+ </footer>
+</body>
+</html>

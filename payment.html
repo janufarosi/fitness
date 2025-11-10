@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Payment page</title>
+    <link rel="stylesheet" href="CSS/fitness.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+  <header>
+        <div class="header">
+            
+            <div class="headlogo">
+                <img src="image/logo.png" alt="image">
+            </div>
+
+
+            <div class="headout">
+            <div class="headnav">
+                <li><a href="home.html" >Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="subscrip.html"class="active">Subscriptions</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </div>
+            <div class="headsea">
+                <input type="text" placeholder="Search Programs">
+                <i class="bi bi-search" style="font-size: 24px;"></i>
+
+            </div>
+            </div>
+
+            <div class="head3">
+               <div class="headimg">
+               <a href="#imag"> <img src="image/logo2.png" alt="image"></a>
+                 
+                 <div class="imga" id="imag">
+                  <a href="#" class="cro"><i class="bi bi-x" style=" font-size:2rem;"></i></a>
+
+                    <h3> My Account </h3>
+                    <li><a href="perinfo.html">Personal Information</a></li>
+                    <li><a href="mypro.html">My program</a></li>
+                    <li><a href="password.html">Password Manager</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                 </div>
+
+               </div>
+               
+                <div class="headht">
+                 <a href="heart.html"> <i class="bi bi-heart" style="color: black; font-size:25px;font-weight:bold;"></i></a>
+
+                </div>
+                <div class="headbel">
+               <a href="#bel"><i class="bi bi-bell fs-3 text-warning"style="font-size: 25px;color:black; font-weight:bold; "></i></a>
+
+               <div class="bell" id="bel">
+                  <a href="#"><i class="bi bi-x" style=" font-size:2rem;"></i></a>
+                  <h4>Program Notification Messages</h4>
+                  <p>1.New program Available</p>
+                  <p>New program Alert!</p>
+                  <p>Advanced fitneswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+               </div>
+
+                </div>
+            </div>
+            
+        </div>
+
+
+
+
+
+
+    </header>
+    
+
+<!--Payment page-->
+<section class="premiumout">
+    <h3>Premium Program</h3>
+ 
+    <div class="premiumin">
+        <div class="premium">
+        <div class="premi subscri">
+            <h3>Premium Plan</h3>
+        <span class="blu">$ 39/Mon</span> <br> <br>
+        <button class="btn">Subscribe Now</button>
+        <h2>Trainer: Sofiya Thomas</h2>
+        </div>
+        <div class="subscri">
+             <p class="wid blue">14 Days Free Trail</p>
+             <p>&#9989;Access to advanced workouts</p>
+        <p>&#9989;Group Challenges</p>
+        <p>&#9989;All Resources</p>
+        <p>&#9989;Nutrition tracking</p>
+        <p>&#9989;Trainer support</p>
+        </div>
+        </div>
+    <div class="premiumrt">
+        <h3>Whats: Included</h3>
+
+        <p>&#9989;Daily Guided Workouts</p>
+        <p>&#9989;Nutrition & Meal Plans</p>
+        <p>&#9989;Weekly Progress Tracking</p>
+        <p>&#9989;Motivational Challenges</p>
+        <p>&#9989;Expert Tips & Coaching</p>
+
+    </div>
+
+
+
+    </div>
+
+
+
+
+<div class="paymentrt">
+        <h3>Payment Selection <a href="#hid"> &#11206; </a>
+        <div class="hide1" id="hid">
+            <li><a href="#credit"> Credit Card</a></li>
+            <li>Google Pay</li>
+            <li>Debit Card</li>
+            <li>UPI</li>
+        </div></h3>
+            
+
+        <!--Hidden section-->
+         <div class="cred" id="credit">
+            <form  class="creform">
+                
+                <div class="lt">
+                    <label for="date">Card Holder Name</label> <br>
+                    <input type="number" autocomplete="on"> <br>
+                </div>
+                
+                <div class="rt">
+                    <label for="time">Card Number</label> <br>
+                    <input type="number" autocomplete="on"> <br>
+                </div>
+
+                <div class="lt">
+                    <label for="date">Expiry Date</label> <br>
+                    <input type="number" autocomplete="on"> <br>
+                </div>
+                
+                <div class="rt">
+                    <label for="time">Cvv</label> <br>
+                    <input type="number" autocomplete="on"> <br>
+                </div>
+                <button id="btn">Proceed</button>
+            </form>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+    <script>
+ document.getElementById("btn").addEventListener("click", function(){
+    const mes = document.getElementById("credit");
+    mes.innerHTML = " &#9989; <br><br> Payment Done Successfully ! <br> <br>  Order has been Placed"
+    mes.style.textAlign = "center";
+    mes.style.width = "400px";
+    mes.style.height ="200px";
+    mes.style.fontSize = "30px";
+
+    setTimeout(() => {
+        window.location.href = "mypro.html"
+    }, 1500);    
+
+ });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--footer section-->
+ <footer>
+    <hr class="gre">
+  <div class="footer">
+                <div class="foot1">
+                    <img src="image/logo.png" alt="image">
+            
+                </div>
+                <div class="foot2">
+                    <h3>About Us</h3>
+                    <li>WHO WE ARE</li>
+                    <li>OUR MISSION</li>
+                    <li>HOW IT WORKS</li>
+                    <li>SUCCESS</li>
+                    <li>COURSES</li>
+                </div>
+                <div class="foot3">
+                    <h3>QUICK LINKS</h3>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Blog</li>
+                </div>
+                <div class="foot3">
+                    <h3>Feature</h3>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </div>
+                <div class="foot4">
+                   <h3>Contact & Social</h3>
+                    <p>123 saik Street, Chennai, TN</p> 
+                    <p>+91 - 7867980-688</p>
+                <p>Fitness@fitnesscenter.com</p>
+                </div>
+                <div class="foot5">
+                    <img src="image/foot.png" alt="image">
+                </div>
+            </div>
+
+            <div class="foot">
+                <div> <p>&copy; 2025 Fitness Center. All rights reserved.</p>
+                <p>Terms & Conditions | Privacy Policy</p></div>
+            <div class="footlast">
+              <h4>Follow Us:</h4>
+              <div class="footlastin">
+              <p><i class="fab fa-youtube"style="font-size: 30px;"></i>&nbsp;&nbsp; 
+                <i class="fab fa-facebook-f"style="font-size: 30px;"></i>&nbsp;
+                <i class="bi bi-twitter text-info fs-3"style="font-size: 30px;"></i>
+               <i class="fab fa-instagram"style="font-size: 30px;"></i></p></div>
+            </div></div>
+        
+
+ </footer>
+</body>
+</html>
